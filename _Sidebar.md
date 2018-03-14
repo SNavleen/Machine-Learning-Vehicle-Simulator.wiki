@@ -7,6 +7,6 @@
 
 [[Expected Results]]
 
-[[Conclusion & Future Work]]
+[[Conclusion and Future Work]]
 
-[[Acknowledgements & References]]
+[[Acknowledgements and References]]
