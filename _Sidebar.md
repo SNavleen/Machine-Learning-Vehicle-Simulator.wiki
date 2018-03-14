@@ -1,2 +1,6 @@
-https://github.com/SNavleen/Capstone/wiki/Introduction
-https://github.com/SNavleen/Capstone/wiki/Dumb-Car-Approach
+Introduction
+Dumb Car Approach
+Smart Car Approach
+Expected Results
+Conclusion & Future Work
+Acknowledgements & References
